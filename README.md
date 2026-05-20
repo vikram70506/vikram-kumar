@@ -78,16 +78,6 @@ alt="redux" width="50" height="50"/>
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=vikram70506&show_icons=true&locale=en&layout=compact&theme=tokyonight"
-alt="Top Languages" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=vikram70506&show_icons=true&locale=en&theme=tokyonight"
-alt="GitHub Stats" />
-</p>
-
-<p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vikram70506&theme=tokyonight"
 alt="GitHub Streak" />
 </p>
